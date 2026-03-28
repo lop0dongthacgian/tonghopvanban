@@ -1,0 +1,12 @@
+# netlify.toml - Cấu hình triển khai Netlify
+
+[build]
+  publish = "."
+  command = "node build.js"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    Content-Security-Policy = "default-src 'self' https:; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:;"

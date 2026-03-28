@@ -1,0 +1,14 @@
+# Bỏ qua file config.js (sẽ được tạo trên Netlify)
+config.js
+
+# File build tạm
+node_modules/
+
+# File hệ thống
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
